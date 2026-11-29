@@ -45,9 +45,6 @@ KIET-EventSphere/
 
 ## 6. Screenshots and Demo
 
-
-## 6. Screenshots and Demo
-
 ### Homepage
 ![KIET EventSphere Homepage](homepage.png)
 
