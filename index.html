@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KIET EventSphere | Campus Events</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Event<span>Sphere.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#registration" class="nav-btn">Join Us ↗</a>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">✦ THE CAMPUS EXPERIENCE PLATFORM</p>
+
+            <h1>
+                Where Campus<br>
+                Life Meets <span>Beyond.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover exciting events, connect with creative minds
+                and experience everything happening at KIET.
+                Your next big experience starts here.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#events" class="primary-btn">
+                    Explore Events ↗
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover More
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h2>20+</h2>
+                    <p>Events</p>
+                </div>
+
+                <div>
+                    <h2>10+</h2>
+                    <p>Categories</p>
+                </div>
+
+                <div>
+                    <h2>1K+</h2>
+                    <p>Students</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE VISUAL -->
+        <div class="hero-visual">
+
+            <div class="visual-glow"></div>
+
+            <div class="visual-card">
+
+                <div class="visual-top">
+                    <span>✦ EVENTSPHERE</span>
+                    <span class="live-dot">● LIVE</span>
+                </div>
+
+                <div class="visual-heading">
+                    <p>YOUR NEXT EXPERIENCE</p>
+                    <h2>Explore What's<br>Happening.</h2>
+                </div>
+
+                <div class="mini-event featured-event">
+
+                    <div class="mini-icon">⌘</div>
+
+                    <div>
+                        <h3>Hackathon 2026</h3>
+                        <p>Innovation starts here</p>
+                    </div>
+
+                    <span>↗</span>
+
+                </div>
+
+                <div class="mini-event">
+
+                    <div class="mini-icon pink">♫</div>
+
+                    <div>
+                        <h3>Cultural Fest</h3>
+                        <p>Music. Art. Memories.</p>
+                    </div>
+
+                    <span>↗</span>
+
+                </div>
+
+                <div class="mini-event">
+
+                    <div class="mini-icon blue">✧</div>
+
+                    <div>
+                        <h3>Tech Workshop</h3>
+                        <p>Learn something new</p>
+                    </div>
+
+                    <span>↗</span>
+
+                </div>
+
+                <div class="visual-footer">
+                    <span>DISCOVER YOUR CAMPUS</span>
+                    <span>✦ ✦ ✦</span>
+                </div>
+
+            </div>
+
+            <div class="floating-label">
+                ✦ Something exciting awaits
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS SECTION -->
+    <section class="events-section" id="events">
+
+        <div class="section-heading">
+
+            <p class="tagline">WHAT'S HAPPENING?</p>
+
+            <h2>Explore Upcoming Events</h2>
+
+            <p>
+                Find your next experience. There's something
+                exciting waiting for everyone.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="event-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for events..."
+            >
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+                <option value="technical">Technical</option>
+                <option value="cultural">Cultural</option>
+                <option value="sports">Sports</option>
+                <option value="workshop">Workshops</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- EVENT CARDS -->
+        <div class="event-grid" id="eventGrid">
+
+
+            <!-- EVENT 1 -->
+            <div class="event-card" data-category="technical">
+
+                <div class="event-image image-one">
+                    <span>TECHNICAL</span>
+                </div>
+
+                <div class="event-info">
+
+                    <p class="event-date">15 DECEMBER 2026</p>
+
+                    <h3>Hackathon 2026</h3>
+
+                    <p>
+                        Build innovative solutions, collaborate
+                        with developers and showcase your skills.
+                    </p>
+
+                    <p class="event-venue">📍 Main Campus</p>
+
+                    <button class="register-btn"
+                        data-event="Hackathon 2026">
+                        Register Now ↗
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENT 2 -->
+            <div class="event-card" data-category="cultural">
+
+                <div class="event-image image-two">
+                    <span>CULTURAL</span>
+                </div>
+
+                <div class="event-info">
+
+                    <p class="event-date">18 DECEMBER 2026</p>
+
+                    <h3>Annual Cultural Fest</h3>
+
+                    <p>
+                        Experience music, dance, art and
+                        unforgettable campus celebrations.
+                    </p>
+
+                    <p class="event-venue">📍 Open Auditorium</p>
+
+                    <button class="register-btn"
+                        data-event="Annual Cultural Fest">
+                        Register Now ↗
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENT 3 -->
+            <div class="event-card" data-category="workshop">
+
+                <div class="event-image image-three">
+                    <span>WORKSHOP</span>
+                </div>
+
+                <div class="event-info">
+
+                    <p class="event-date">20 DECEMBER 2026</p>
+
+                    <h3>AI & Tech Workshop</h3>
+
+                    <p>
+                        Explore artificial intelligence and
+                        learn about emerging technologies.
+                    </p>
+
+                    <p class="event-venue">📍 Seminar Hall</p>
+
+                    <button class="register-btn"
+                        data-event="AI & Tech Workshop">
+                        Register Now ↗
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENT 4 -->
+            <div class="event-card" data-category="sports">
+
+                <div class="event-image image-four">
+                    <span>SPORTS</span>
+                </div>
+
+                <div class="event-info">
+
+                    <p class="event-date">22 DECEMBER 2026</p>
+
+                    <h3>Inter-College Sports Meet</h3>
+
+                    <p>
+                        Compete, challenge yourself and
+                        celebrate the spirit of sportsmanship.
+                    </p>
+
+                    <p class="event-venue">📍 Sports Ground</p>
+
+                    <button class="register-btn"
+                        data-event="Inter-College Sports Meet">
+                        Register Now ↗
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <p id="noEvents" class="no-events" hidden>
+            No events found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <p class="tagline">ABOUT EVENTSPHERE</p>
+
+        <h2>
+            Everything Happening on Campus,
+            In One Place.
+        </h2>
+
+        <p>
+            KIET EventSphere is a student-focused event discovery
+            platform designed to make campus experiences more
+            accessible. Explore events, discover opportunities
+            and register for activities with ease.
+        </p>
+
+    </section>
+
+
+    <!-- REGISTRATION SECTION -->
+    <section class="registration-section" id="registration">
+
+        <div class="section-heading">
+
+            <p class="tagline">JOIN THE EXPERIENCE</p>
+
+            <h2>Register for an Event</h2>
+
+            <p>
+                Fill in your details to reserve your spot.
+            </p>
+
+        </div>
+
+
+        <form id="registrationForm">
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Your Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="studentEmail"
+                placeholder="Your Email Address"
+                required
+            >
+
+            <select id="selectedEvent" required>
+
+                <option value="">Select an Event</option>
+
+                <option value="Hackathon 2026">
+                    Hackathon 2026
+                </option>
+
+                <option value="Annual Cultural Fest">
+                    Annual Cultural Fest
+                </option>
+
+                <option value="AI & Tech Workshop">
+                    AI & Tech Workshop
+                </option>
+
+                <option value="Inter-College Sports Meet">
+                    Inter-College Sports Meet
+                </option>
+
+            </select>
+
+            <button type="submit" class="primary-btn">
+                Submit Registration ↗
+            </button>
+
+        </form>
+
+        <p id="successMessage"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Event<span>Sphere.</span></h2>
+
+        <p>Discover. Explore. Register.</p>
+
+        <p>
+            © 2026 KIET EventSphere.
+            Created for academic purposes.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
