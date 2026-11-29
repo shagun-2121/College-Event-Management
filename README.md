@@ -93,6 +93,10 @@ The project is deployed using Amazon S3 Static Website Hosting.
 - Admin dashboard for event management
 - Email confirmation after registration
 
+## Project Status
+
+Successfully developed and deployed using AWS S3 Static Website Hosting.
+
 ## Author
 
 KIET Deemed to be University
