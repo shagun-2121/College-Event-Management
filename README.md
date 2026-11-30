@@ -57,6 +57,16 @@ KIET-EventSphere/
 ### Registration Section
 ![Registration Section](registration.png)
 
+### Bucket Policy
+![Bucket Policy](Bucket-Policy.png)
+
+### Uploaded Objects
+![Uploaded Objects](Uploaded-objects.png)
+
+### Static Website Hosting
+![Static Website Hosting](Static-Website-Hosting.png)
+
+
 
 ## 7. AWS Deployment Details
 
