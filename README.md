@@ -96,6 +96,8 @@ Successfully developed and deployed using AWS S3 Static Website Hosting.
 
 ## Author
 
+Shagun
+BTECH - Cyber Security
 KIET Deemed to be University
 
 Academic Project – 2026
